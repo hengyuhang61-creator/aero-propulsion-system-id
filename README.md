@@ -61,3 +61,7 @@ The raw proprietary CFD assets and sensitive logs remain private, so this reposi
 ## License and citation
 
 [MIT](LICENSE) covers original code, synthetic tests, and original documentation only. NASA experimental data, MDCHAMP code, papers, and proprietary simulator files retain their separate rights and are not bundled. See [CITATION.cff](CITATION.cff) and cite the original experimental and methodological sources separately.
+
+## Independent SWBLI validation audit
+
+The separate [SWBLI validation audit](research/swbli-validation-audit/README.md) provides reproducible post-processing checks for the NASA Mach 2.5 axisymmetric interaction and a Mach 2.05 SU2 reference study. It includes a deterministic truncated-profile coverage example, source-pinned velocity-profile error calculations, and window-selection sensitivity analysis. This work does **not** assert a new turbulence law or independently reproduce the native SU2 solver run.

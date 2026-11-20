@@ -1,0 +1,14 @@
+{
+  "m205_3mm_z21_piv_profiles.csv": {
+    "url": "https://raw.githubusercontent.com/ofirnirr/SU2-SWBLI-Mach-2-RANS-Validation/2b2be8c4e982af6e97542237aeaaf9da615707bd/results/validation/M205_3mm_z21/m205_3mm_z21_piv_profiles.csv",
+    "sha256": "3c4f862b2c036a2cb4c02cc01a389b6827f1a49134234288a50b6e29732a81f8"
+  },
+  "SA_M205_3mm_medium_su2_profiles_z21.csv": {
+    "url": "https://raw.githubusercontent.com/ofirnirr/SU2-SWBLI-Mach-2-RANS-Validation/2b2be8c4e982af6e97542237aeaaf9da615707bd/results/validation/M205_3mm_z21/SA_M205_3mm_medium_su2_profiles_z21.csv",
+    "sha256": "98d7f514f944c9f5f2d511460533d0b593f3e14a88461d570209abc134deb380"
+  },
+  "SST_M205_3mm_medium_su2_profiles_z21.csv": {
+    "url": "https://raw.githubusercontent.com/ofirnirr/SU2-SWBLI-Mach-2-RANS-Validation/2b2be8c4e982af6e97542237aeaaf9da615707bd/results/validation/M205_3mm_z21/SST_M205_3mm_medium_su2_profiles_z21.csv",
+    "sha256": "5b3a4fb6a683bd5a4ee09c2e6ef0a5360a8c2f919f5f888e85ccee35fac69916"
+  }
+}
