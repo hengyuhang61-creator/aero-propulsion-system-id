@@ -2,6 +2,10 @@
 
 A small reproducible study of **NASA Sajben steady wall-pressure response** and unresolved CFD convergence. This is exploratory internal-flow research, not a validated propulsion model or a general research platform.
 
+**Featured project: [cfd-profile-audit](https://github.com/hengyuhang61-creator/cfd-profile-audit)**
+
+Audit CFD profile coverage, run an offline zero-error counterexample, and follow two NASA SWBLI teaching cases.
+
 | Result | Status |
 |---|---|
 | R08 two-condition experimental pressure contrast | Recomputed; bottom shock estimator shift **+0.8585 H**, top **+0.7665 H** |
