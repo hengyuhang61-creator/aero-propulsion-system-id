@@ -1,5 +1,9 @@
 # Aero Propulsion System ID
 
+## Maintenance status — retired
+
+Independent development is retired. The historical Sajben studies remain available here. R14 research and unmerged PR #2 are preserved at [the pinned preservation branch](https://github.com/hengyuhang61-creator/aero-propulsion-system-id/tree/preserve/r14-pr2-20261202) (commit `e9a9f0084b5573f06496d1a811a16653b4108f87`); this does not certify its numerical results or merge the PR. Active CFD research belongs in [MachAtlas](https://github.com/hengyuhang61-creator/machatlas); evidence and decision tooling belongs in [Research Decision Engine](https://github.com/hengyuhang61-creator/research-decision-engine).
+
 A small reproducible study of **NASA Sajben steady wall-pressure response** and unresolved CFD convergence. This is exploratory internal-flow research, not a validated propulsion model or a general research platform.
 
 **Featured project: [cfd-profile-audit](https://github.com/hengyuhang61-creator/cfd-profile-audit)**
